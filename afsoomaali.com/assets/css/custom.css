@@ -1,0 +1,126 @@
+ .body {
+  background-color: #f5f7fa; font-size: 15px } 
+
+.boxs {
+  background-color: #fff;
+  margin-top: 25px;
+  margin-bottom: 25px;padding: 15px 20px;
+}
+
+/* user sidebar */
+.user-area .sidebar {
+  background: #fff;
+  border-radius: 10px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  padding: 15px;
+}  
+.user-area .sidebar ul{
+ margin-left: 0px;padding-left: 0px;
+}
+.user-area .sidebar .sidebar-list li{
+  list-style: none;
+}
+
+.user-area .sidebar .user-menu-list li a::before{
+  content: "\e122";
+  position: absolute;
+  font-family: "Font Awesome 6 Pro";
+  left: 0px;
+  top: 13px;
+  color: #1c70a2;
+  font-size: 8px;
+  font-weight: bold;
+}
+
+.user-area .sidebar-top {
+  text-align: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ccc;
+}
+ 
+
+.user-area .sidebar-profile-img button {
+  position: absolute;
+  border-radius: 50px;
+  background: #1c70a2;
+  color: #fff;
+  width: 30px;
+  height: 30px;
+  line-height: 28px;
+  text-align: center;
+  border: none;
+  right: 0;
+  bottom: 0;
+}
+
+.user-area .profile-img-file {
+  display: none;
+}
+
+.user-area .sidebar-list li {
+  margin: 5px 0;
+}
+
+.user-area .sidebar-list li a {
+  color: #1c70a2;
+  padding: 6px 6px 6px 15px;
+  display: block;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.user-area .sidebar-list li a:hover {
+   
+}
+
+.user-area .sidebar-list li a i {
+  margin-right: 5px;
+  color: #1c70a2;
+}
+
+.user-area .sidebar-list .active i {
+  color: #fff;
+}
+
+.user-area .sidebar-list .active {
+  background: #1c70a2;
+  color: #fff;
+  border-radius: 8px;
+}
+
+.user-area .sidebar-list li a span{
+  float: right;
+  line-height: unset;
+  padding: 0px 6px;
+  border-radius: 10px;
+  margin-top: 3.7px;
+}
+.multiple_choice { 
+  height: 80px;
+  overflow: scroll;
+  overflow-x: auto;
+  overflow-y: scroll;
+  border: solid 1px #ccc;
+  background-color: #f6f6f6;
+ }
+.f-12{font-size:12px}
+ .dmboxs {
+            background-color: #f6f6f6;
+            border: 1px solid #cccccc;
+            padding: 5px
+        }
+.afsrch {
+            color: #034e80;
+            font-weight: 600
+        }
+ 
+        .afsboxx:nth-child(odd) {
+            background-color: #ffffff;font-weight: 500;line-height:25px;padding: 0px 5px;font-size:13px;min-height:26px;width:100%;
+        }
+
+        .afsboxx:nth-child(even) {
+            background-color: #f1eded;font-weight: 500;line-height:25px;padding: 0px 5px;font-size:13px;min-height:26px;width:100%;
+        }
+.afsombg{background-color: #eaf4f7;padding: 10px;margin-bottom: 20px;}

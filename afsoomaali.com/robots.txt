@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /smtp/
+Disallow: /assets/
+
+# Internal / processing files (optional block)
+Disallow: /search_include.php
+Disallow: /sketch-diff.php
+
+Allow: /
+
+Sitemap: https://afsoomaali.com/sitemap.xml
